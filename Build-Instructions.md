@@ -31,7 +31,7 @@ Then, set your device in flash-mode again, and flash the new firmware:
 ``` esptool.py -p /dev/<your_ESPPort> --baud 115200 write_flash -fs 4MB -fm dio -ff 40m \```
 ```0x0 rboot.bin 0x1000 blank_config.bin 0x2000 otaboot.bin ```
 
-Note: If you use an old version of esptool, you must change -fs 4MB to -fs 32m.
+Note: If you use an old version of esptool, you must change `-fs 4MB` to `-fs 32m`.
 
 4. You must configure wifi network and OTA repository. To configure wifi settings, device generates its own Wifi in AP mode. You must connect to it in order to setup your wifi network. Simply take your iOS device, go to Setting -> Wi-Fi, and search a SSID with **LCM-** followed of last MAC address, connect to it, and wait a few seconds until a web appears showing you all wifi networks that the device has found. Select yours, and enter password. **Don't touch Join button yet!!**
 
@@ -40,9 +40,13 @@ Now, you must configure OTA repository as well. It's very important that you con
 **Important!!! Make sure to copy this as it is shown!!! Its case-sensitive!**
 
 * OTA repository for **Eve Motion**:
+
 ```HomeKidd/ESP8266-HomeKit-Motion-Sensor-Elgato-Eve```
+
 * OTA binary file:
+
 ```main.bin```
+
 5. To finish initial setup, click Join button and wait about 7 minutes until process finish (While installation is working, device doesn't show anything, and buttons don't work). After that, LED turns on for a couple of seconds and you will be able to add your accessory to your HomeKit ecosystem using Home App.
 _**Note:** If installation fails, you must start all process again from step 2._
 
