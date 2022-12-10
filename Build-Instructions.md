@@ -43,7 +43,7 @@ Now, you must configure OTA repository as well. It's very important that you con
 
 **Important!!! Make sure to copy this as it is shown!!! Its case-sensitive!**
 
-* OTA repository for **Eve Motion**:
+* OTA repository for **WiFi Thermostat**:
 
 ```
 xrust83/homekit_wifi_thermostat
