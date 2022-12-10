@@ -2,9 +2,9 @@
 
 ## Windows
 
-### For Windows you can use the official [Firmware Download Tool by Espressif](https://www.espressif.com/en/support/download/other-tools)!
+**For Windows you can use the official [Firmware Download Tool by Espressif](https://www.espressif.com/en/support/download/other-tools)!**
 
-### Settings:
+**Settings:**
 
 * Baud rate 115200
 * Flash size 4MB (megabyte) or 32mbit (megabit) (depending on your module)
