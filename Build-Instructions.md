@@ -22,14 +22,18 @@
 
 First, erase flash:
 
-```esptool.py -p /dev/<your_ESPPort> erase_flash```
+```
+esptool.py -p /dev/<your_ESPPort> erase_flash
+```
 
 _Normally, your ESPPort will be something like /dev/tty.USB0000_
 
 Then, set your device in flash-mode again, and flash the new firmware:
 
-``` esptool.py -p /dev/<your_ESPPort> --baud 115200 write_flash -fs 4MB -fm dio -ff 40m \```
-```0x0 rboot.bin 0x1000 blank_config.bin 0x2000 otaboot.bin ```
+```
+esptool.py -p /dev/<your_ESPPort> --baud 115200 write_flash -fs 4MB -fm dio -ff 40m \
+0x0 rboot.bin 0x1000 blank_config.bin 0x2000 otaboot.bin
+```
 
 Note: If you use an old version of esptool, you must change `-fs 4MB` to `-fs 32m`.
 
@@ -42,14 +46,14 @@ Now, you must configure OTA repository as well. It's very important that you con
 * OTA repository for **Eve Motion**:
 
 ```
-
 xrust83/homekit_wifi_thermostat
-
 ```
 
 * OTA binary file:
 
-```main.bin```
+```
+main.bin
+```
 
 5. To finish initial setup, click Join button and wait about 7 minutes until process finish (While installation is working, device doesn't show anything, and buttons don't work). After that, LED turns on for a couple of seconds and you will be able to add your accessory to your HomeKit ecosystem using Home App.
 _**Note:** If installation fails, you must start all process again from step 2._
