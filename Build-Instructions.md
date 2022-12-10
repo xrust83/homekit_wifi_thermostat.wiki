@@ -1,4 +1,4 @@
-Windows
+# Windows
 
 For Windows you can use the official [Firmware Download Tool by Espressif](https://www.espressif.com/en/support/download/other-tools)!
 
