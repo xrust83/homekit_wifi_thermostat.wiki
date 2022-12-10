@@ -1,8 +1,10 @@
 # Windows
 
-## For Windows you can use the official [Firmware Download Tool by Espressif](https://www.espressif.com/en/support/download/other-tools)!
+## SOFTWARE PREPARATION
 
-## Settings:
+### For Windows you can use the official [Firmware Download Tool by Espressif](https://www.espressif.com/en/support/download/other-tools)!
+
+### Settings:
 
 * Baud rate 115200
 * Flash size 4MB (megabyte) or 32mbit (megabit) (depending on your module)
@@ -11,11 +13,12 @@
 * 0x1000 blank_config.bin
 * 0x2000 otaboot.bin (or main.bin)
 * 40MHz
-* Installation with OTA
 
-Download [otaboot.bin](https://github.com/HomeACcessoryKid/life-cycle-manager/releases/download/1.0.0/otaboot.bin), [rboot.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/rboot.bin) and [blank_config.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/blank_config.bin).
-Connect your device to your FTDI adapter in flash-mode (Normally hold down device button while connecting).
-Use [esptool.py](https://github.com/themadinventor/esptool) to flash it in your device:
+## Installation with OTA
+
+1. Download [otaboot.bin](https://github.com/HomeACcessoryKid/life-cycle-manager/releases/download/1.0.0/otaboot.bin), [rboot.bin] (https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/rboot.bin) and [blank_config.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/blank_config.bin).
+2. Connect your device to your FTDI adapter in flash-mode (Normally hold down device button while connecting).
+3. Use [esptool.py](https://github.com/themadinventor/esptool) to flash it in your device:
 First, erase flash:
 
 esptool.py -p /dev/<your_ESPPort> erase_flash
