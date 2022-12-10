@@ -21,7 +21,7 @@
 3. Use [esptool.py](https://github.com/themadinventor/esptool) to flash it in your device:
 First, erase flash:
 
-esptool.py -p /dev/<your_ESPPort> erase_flash
+`esptool.py -p /dev/<your_ESPPort> erase_flash`
 Normally, your ESPPort will be something like /dev/tty.USB0000
 
 Then, set your device in flash-mode again, and flash the new firmware:
