@@ -1,17 +1,17 @@
 # Windows
 
-For Windows you can use the official [Firmware Download Tool by Espressif](https://www.espressif.com/en/support/download/other-tools)!
+## For Windows you can use the official [Firmware Download Tool by Espressif](https://www.espressif.com/en/support/download/other-tools)!
 
-Settings:
+## Settings:
 
-Baud rate 115200
-Flash size 4MB (megabyte) or 32mbit (megabit) (depending on your module)
-Flash Mode DIO (or QIO, depending on your module)
-0x0000 rboot.bin
-0x1000 blank_config.bin
-0x2000 otaboot.bin (or main.bin)
-40MHz
-Installation with OTA
+* Baud rate 115200
+* Flash size 4MB (megabyte) or 32mbit (megabit) (depending on your module)
+* Flash Mode DIO (or QIO, depending on your module)
+* 0x0000 rboot.bin
+* 0x1000 blank_config.bin
+* 0x2000 otaboot.bin (or main.bin)
+* 40MHz
+* Installation with OTA
 
 Download [otaboot.bin](https://github.com/HomeACcessoryKid/life-cycle-manager/releases/download/1.0.0/otaboot.bin), [rboot.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/rboot.bin) and [blank_config.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/blank_config.bin).
 Connect your device to your FTDI adapter in flash-mode (Normally hold down device button while connecting).
