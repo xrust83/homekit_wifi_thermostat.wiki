@@ -41,7 +41,7 @@ Now, you must configure OTA repository as well. It's very important that you con
 
 * OTA repository for **Eve Motion**:
 
-```HomeKidd/ESP8266-HomeKit-Motion-Sensor-Elgato-Eve```
+``HomeKidd/ESP8266-HomeKit-Motion-Sensor-Elgato-Eve``
 
 * OTA binary file:
 
