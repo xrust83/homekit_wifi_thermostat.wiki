@@ -16,7 +16,8 @@
 
 # Installation with OTA
 
-1. Download [otaboot.bin](https://github.com/HomeACcessoryKid/life-cycle-manager/releases/download/1.0.0/otaboot.bin), [rboot.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/rboot.bin) and [blank_config.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/blank_config.bin).
+
+1. Download (https://github.com/HomeACcessoryKid/life-cycle-manager/releases/download/2.2.5/otaboot.bin), [rboot.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/rboot.bin) and [blank_config.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/blank_config.bin).
 2. Connect your device to your FTDI adapter in flash-mode (Normally hold down device button while connecting).
 3. Use [esptool.py](https://github.com/themadinventor/esptool) to flash it in your device:
 
